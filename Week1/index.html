@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Frontend Interface</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">DecodeLabs</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>Responsive Frontend Interface</h1>
+        <p>
+            Build beautiful and adaptive web experiences using
+            HTML, CSS and JavaScript.
+        </p>
+        <a href="#features" class="btn">Explore</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+        alt="Responsive Design">
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Project</h2>
+    <p>
+        This project demonstrates the fundamentals of frontend
+        development and responsive web design. It follows a
+        mobile-first approach and adapts beautifully across
+        desktop, tablet and mobile devices.
+    </p>
+</section>
+
+<section class="features" id="features">
+    <h2>Technologies Used</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Semantic structure and accessibility.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Modern layouts with Grid and Flexbox.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Dynamic and interactive functionality.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="stats">
+    <div class="box">
+        <h2 class="counter" data-target="500">0</h2>
+        <p>Students</p>
+    </div>
+
+    <div class="box">
+        <h2 class="counter" data-target="100">0</h2>
+        <p>Projects</p>
+    </div>
+
+    <div class="box">
+        <h2 class="counter" data-target="50">0</h2>
+        <p>Mentors</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter your name">
+        <input type="email" id="email" placeholder="Enter your email">
+        <textarea id="message" rows="5"
+        placeholder="Enter your message"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Responsive Frontend Interface | Built with HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

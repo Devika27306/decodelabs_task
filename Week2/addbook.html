@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Book</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+
+<h2 class="logo">📚 BookHub</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="books.html">Books</a></li>
+<li><a href="addbook.html">Add Book</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section style="padding:60px 8%;">
+
+<h2 style="text-align:center;color:#1e3a8a;">Add New Book</h2>
+
+<form id="bookForm" style="max-width:500px;margin:auto;">
+
+<input type="text" id="title" placeholder="Book Title" required>
+
+<br><br>
+
+<input type="text" id="author" placeholder="Author" required>
+
+<br><br>
+
+<input type="number" id="price" placeholder="Price" required>
+
+<br><br>
+
+<select id="category">
+
+<option>Programming</option>
+
+<option>Science</option>
+
+<option>Business</option>
+
+<option>Novel</option>
+
+</select>
+
+<br><br>
+
+<button class="btn" type="submit">Add Book</button>
+
+</form>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
